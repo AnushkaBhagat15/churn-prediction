@@ -1,2 +1,2 @@
-# it-sla-prediction
-Predicting IT helpdesk SLA breaches using Logistic Regression, with model versioning through Git tags 
+# churn-prediction
+Telecom customer churn prediction using Random Forest with data preprocessing and model versioning through Git tags.
